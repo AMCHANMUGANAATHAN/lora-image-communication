@@ -1,0 +1,6 @@
+sample,file_size_bytes,expected_packets,sft_sender_time_s,ift_sender_time_s,sft_sender_throughput_bps,ift_sender_throughput_bps,ift_time_reduction_percent,ift_throughput_improvement
+1,5486,25,110.48,42.96,397.24,1021.56,61.11,2.57
+2,16550,73,325.18,117.37,407.16,1128.02,63.90,2.77
+3,39700,175,779.34,275.51,407.52,1152.78,64.65,2.83
+4,96392,425,1892.32,663.08,407.51,1162.96,64.96,2.85
+5,232110,1023,4555.16,1590.14,407.64,1167.74,65.09,2.86
